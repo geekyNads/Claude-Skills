@@ -27,7 +27,7 @@ After every `git pull` that adds or moves a skill, run `install.sh` again. It li
 | `delivery` | `git` | `git-basics-coach`, `ship-pr` |
 | | `release` | `deploy-first-app`, `launch-checklist`, `readme-writer` |
 | `workflow` | `sessions` | `token-saver`, `session-handoff` |
-| | `professional` | `work-mail`, `internship-autopilot` |
+| | `professional` | `work-mail` |
 
 New skill? Put it in the subdomain it fits, add it to this table, and run `install.sh`.
 
@@ -84,4 +84,7 @@ Each skill kicks in automatically when you ask for what it covers, or call it by
 - `premium-ui-pass`: responsive, polished, SEO-ready UI
 - `work-mail`: reports and emails from real repo state
 - `security-war-room`: hacker vs white hat vs analyst before production
-- `internship-autopilot`: find, filter, auto-apply to LinkedIn internships, and reach out to job posters
+
+## License
+
+[MIT](LICENSE)
